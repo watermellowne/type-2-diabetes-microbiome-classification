@@ -1,0 +1,10 @@
+numpy
+pandas==2.3.3
+scipy
+matplotlib
+seaborn
+scikit-learn
+antropy
+jupyter
+ipykernel
+openpyxl
